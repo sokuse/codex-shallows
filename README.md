@@ -1,6 +1,8 @@
 # 浅海 · Codex Shallows
 
-给 macOS 上的 Codex 添一片浅海。鱼群会沿着珊瑚礁巡游，鼠标移过时水面保持平静。单击一下，水波散开，附近的小鱼就会游过来。
+给 macOS 上的 **Codex 桌面端**（ChatGPT Desktop）添一片可互动的 WebGL 动态壁纸与主题皮肤。鱼群会沿着珊瑚礁巡游，鼠标移过时水面保持平静。单击一下，水波散开，附近的小鱼就会游过来。
+
+**简体中文** · [English](README.en.md) · [**在线试玩（浏览器直接戳水面看小鱼）**](https://sokuse.github.io/codex-shallows/)
 
 [从源码安装](#从源码安装) · [场景库](#切换场景) · [两种显示方式](#两种显示方式) · [开发新场景](SCENES.md) · [MIT 许可](LICENSE)
 
@@ -8,7 +10,7 @@
 
 **窗口模式 · 浅色**　动画由浅海实时渲染，窗口中的项目和对话均为虚构示例。
 
-[单独看动图](docs/preview/codex-shallows.gif) · [浅色高清图](docs/preview/codex-light.jpg) · [深色高清图](docs/preview/codex-dark.jpg)
+[在线试玩全部 9 个场景](https://sokuse.github.io/codex-shallows/) · [单独看动图](docs/preview/codex-shallows.gif) · [浅色高清图](docs/preview/codex-light.jpg) · [深色高清图](docs/preview/codex-dark.jpg)
 
 | 珊瑚浅海 | 极光之夜 | 日落山岚 |
 | :---: | :---: | :---: |
